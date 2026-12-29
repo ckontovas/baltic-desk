@@ -542,8 +542,8 @@ export default function App() {
 
       <footer className="no-print border-t border-[#E2E6EC] bg-white mt-12">
         <div className="max-w-[1380px] mx-auto px-5 md:px-8 py-5 flex flex-wrap items-center justify-between gap-4 text-xs text-[#6B7280]">
-          <p>Baltic Desk — UK Postgraduate Voyage Chartering &amp; Shipbroking Simulator</p>
-          <p>Educational market scenarios · All freight calculations in USD</p>
+          <p>Baltic Desk —  Voyage Chartering &amp; Shipbroking Simulator</p>
+          <p>7165MAR - Liverpool John Moores University - Created by Christos A. Kontovas</p>
         </div>
       </footer>
     </div>
