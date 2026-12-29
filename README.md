@@ -1,17 +1,11 @@
 # Baltic Desk
 
 A browser-based voyage chartering and shipbroking teaching simulator.
+7165MAR Chartering and Shipbrocking
+Liverpool John Moores University
 
-## Run locally
+Licence: Free to use with attribution to source - Christos A. Kontovas
 
-Use Node.js 24.
-
-```bash
-npm ci
-npm run dev
-```
-
-Open http://localhost:3000. The default mode uses deterministic, local teaching rules and needs no API key. Scenarios and fixture data run in the browser.
 
 ## Publish on GitHub Pages
 
