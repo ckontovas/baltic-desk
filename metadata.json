@@ -1,0 +1,6 @@
+{
+  "name": "Baltic Desk — Voyage Chartering & Shipbroking Simulator",
+  "description": "UK postgraduate maritime teaching platform for shipbroking students to calculate voyage estimates, TCE, laytime, and negotiate voyage charter fixtures on behalf of shipowners.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
